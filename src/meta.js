@@ -15,6 +15,9 @@ const icon = q => (g, shadow) => {
   g.restore();
 };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'jinn', motif: 'magic', start: 'প্রদীপ ঘষো', line: 'তিনটা ধাঁধা, একটা প্রদীপ, এক জ্বিন', vars: { hot: '#c07bff', ink: '#19002e', r: '26px', skew: '0deg', track: '.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#d7a6ff', glow: [0.7, 0.3, 1], core: [1, 0.85, 0.6] },
   key: 'jinn', tag: 'JINN', top: 'ASK · THINK · GUESS', piece: 'প্রশ্ন',
   showcase: [['p', 0], ['o', 1], ['p', 2], ['o', 3], ['p', 4], ['o', 5], ['r', 6], ['b', 7], ['g', 8], ['x', 'back']],
   toss: [['p', 0], ['o', 3], ['r', 6], ['b', 7], ['p', 2], ['o', 5], ['g', 8], ['y', 9]],
